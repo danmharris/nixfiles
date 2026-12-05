@@ -9,6 +9,7 @@
     hunspellDicts.en_GB-ise
     discord
     mumble
+    darktable
   ];
 
   programs.direnv = {
