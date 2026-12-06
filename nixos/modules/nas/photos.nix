@@ -11,6 +11,10 @@ in {
       type = lib.types.listOf lib.types.str;
       default = [];
     };
+    lazy = lib.mkOption {
+      type = lib.types.bool;
+      default = false;
+    };
   };
 
   config = lib.mkIf (cfg.enable) {
@@ -20,10 +24,14 @@ in {
     };
 
     fileSystems = {
-      "/mnt/photos" = {
-        device = "nas.dnhrrs.xyz:/volume1/Photos";
-        fsType = "nfs";
-      };
+      "/mnt/photos" =
+        {
+          device = "nas.dnhrrs.xyz:/volume1/Photos";
+          fsType = "nfs";
+        }
+        // lib.optionalAttrs cfg.lazy {
+          options = ["x-systemd.automount" "noauto"];
+        };
     };
   };
 }

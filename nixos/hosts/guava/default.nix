@@ -12,6 +12,7 @@
     gnome.enable = true;
     printing.enable = true;
     steam.enable = true;
+    nas.mounts.photos.enable = true;
   };
 
   programs.virt-manager.enable = true;
