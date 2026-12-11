@@ -4,7 +4,7 @@
   inputs = {
     # Specify the source of Home Manager and Nixpkgs.
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
-    nixpkgs-unstable.url = "github:nixos/nixpkgs/581fa426f678068ddd6b08d92de20aae35e5235f";
+    nixpkgs-unstable.url = "github:nixos/nixpkgs/f4f0e02ddc4b185c368259268f3bcd335f39ccfb";
     catppuccin.url = "github:catppuccin/nix/release-26.11";
     flake-parts.url = "github:hercules-ci/flake-parts";
     home-manager = {
